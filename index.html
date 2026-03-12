@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pokemon Fire Red - GBA Emulator</title>
+</head>
+<body>
+    <!-- The emulator will be injected into this div -->
+    <div id="game-container" style="width: 100%; height: 600px;"></div>
+
+    <script>
+        // Configuration for the emulator
+        window.EJS_player = '#game-container'; // ID of the div above
+        window.EJS_core = 'gba';                // Sets the system to GBA
+        window.EJS_gameUrl = 'path/to/your/pokemon_firered.gba'; // Path to your ROM file
+        window.EJS_pathtodata = 'https://cdn.emulatorjs.org/stable/data/'; // CDN for emulator files
+    </script>
+    
+    <!-- Load the emulator engine -->
+    <script src="https://cdn.emulatorjs.org"></script>
+</body>
+</html>
